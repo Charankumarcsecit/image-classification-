@@ -1,0 +1,112 @@
+[
+  {
+    "score": 0.9642801880836487,
+    "label": "chair",
+    "box": {
+      "xmin": 64,
+      "ymin": 0,
+      "xmax": 149,
+      "ymax": 61
+    }
+  },
+  {
+    "score": 0.937170147895813,
+    "label": "cell phone",
+    "box": {
+      "xmin": 60,
+      "ymin": 103,
+      "xmax": 74,
+      "ymax": 126
+    }
+  },
+  {
+    "score": 0.9875210523605347,
+    "label": "cup",
+    "box": {
+      "xmin": 205,
+      "ymin": 137,
+      "xmax": 233,
+      "ymax": 169
+    }
+  },
+  {
+    "score": 0.6374245285987854,
+    "label": "bowl",
+    "box": {
+      "xmin": 175,
+      "ymin": 63,
+      "xmax": 197,
+      "ymax": 81
+    }
+  },
+  {
+    "score": 0.8450018763542175,
+    "label": "mouse",
+    "box": {
+      "xmin": 11,
+      "ymin": 147,
+      "xmax": 25,
+      "ymax": 161
+    }
+  },
+  {
+    "score": 0.9636272192001343,
+    "label": "cell phone",
+    "box": {
+      "xmin": 79,
+      "ymin": 104,
+      "xmax": 92,
+      "ymax": 127
+    }
+  },
+  {
+    "score": 0.964522659778595,
+    "label": "mouse",
+    "box": {
+      "xmin": 20,
+      "ymin": 133,
+      "xmax": 33,
+      "ymax": 147
+    }
+  },
+  {
+    "score": 0.7755486965179443,
+    "label": "laptop",
+    "box": {
+      "xmin": 3,
+      "ymin": 90,
+      "xmax": 56,
+      "ymax": 133
+    }
+  },
+  {
+    "score": 0.999439537525177,
+    "label": "laptop",
+    "box": {
+      "xmin": 99,
+      "ymin": 39,
+      "xmax": 171,
+      "ymax": 118
+    }
+  },
+  {
+    "score": 0.565136194229126,
+    "label": "book",
+    "box": {
+      "xmin": 2,
+      "ymin": 24,
+      "xmax": 22,
+      "ymax": 58
+    }
+  },
+  {
+    "score": 0.6469473838806152,
+    "label": "remote",
+    "box": {
+      "xmin": 181,
+      "ymin": 90,
+      "xmax": 187,
+      "ymax": 100
+    }
+  }
+]
